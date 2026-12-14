@@ -1,0 +1,19 @@
+# render.yaml — WeatherBet (bot_v3) como Background Worker
+# Deploy: Render -> New -> Blueprint -> conecte o repo -> aplique este arquivo.
+services:
+  - type: worker
+    name: weatherbet-bot
+    runtime: python
+    plan: free
+    region: oregon
+    branch: main
+    buildCommand: pip install -r requirements.txt
+    # Safe default: paper trading. Switch to live only deliberately.
+    startCommand: python bot_v3.py run --paper
+    envVars:
+      - key: PAPER
+        value: "1"
+      - key: PAPER_BALANCE
+        value: "1000"
+      - key: SIG_TYPE
+        value: "0"

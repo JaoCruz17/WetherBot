@@ -1,0 +1,17 @@
+# Secrets (nunca comitar)
+.env
+.env.*
+
+# Dados de runtime do bot
+data/
+simulation.json
+*.json.bak
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# O template de exemplo nao tem segredos e deve ir para o repo
+!.env.example

@@ -1,0 +1,6 @@
+requests>=2.25.0
+py_clob_client
+web3
+eth-account
+python-dotenv
+tzdata
